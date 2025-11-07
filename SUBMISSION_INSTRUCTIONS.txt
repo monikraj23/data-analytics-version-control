@@ -1,0 +1,23 @@
+SUBMISSION CHECKLIST & INSTRUCTIONS
+
+1) Create the repository:
+   - Folder name: data-analytics-version-control
+   - Files to include: data_cleaning.py, README.md, reflection.md, (and any screenshots)
+
+2) Required screenshots (save them as images, labeled clearly):
+   - git_config.png  -> output of `git config --list`
+   - git_status.png  -> output of `git status` after staging files
+   - git_log.png     -> output of `git log --oneline` showing commits
+   - github_repo.png -> screenshot of your GitHub repo page showing files
+   - (Optional) terminal_push.png -> screenshot showing `git push` success
+
+3) Terminal commands: see sample_git_commands.sh for the exact sequence. Replace placeholders:
+   - <GITHUB-USERNAME> with your GitHub username
+   - <REPO-URL> with the HTTPS clone URL from GitHub (e.g. https://github.com/username/data-analytics-version-control.git)
+
+4) How to create the final submission on the course platform:
+   - Provide the GitHub repository link.
+   - Upload the screenshots.
+   - Upload the reflection file (PDF or Markdown). You can convert reflection.md to PDF using any text editor or `pandoc`.
+
+Good luck!
